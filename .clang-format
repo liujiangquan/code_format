@@ -1,0 +1,34 @@
+#c/c++ code format
+
+BasedOnStyle: Google
+
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 120
+
+# ---- 大括号换行（Allman）----
+BreakBeforeBraces: Allman
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+
+# ---- 关键：保证函数之间有空行 ----
+SeparateDefinitionBlocks: Always    # ★★★ 自动给函数之间加空行
+MaxEmptyLinesToKeep: 1              # 只保留一个空行（正好满足你的需求）
+
+# ---- include 和对齐 ----
+SortIncludes: false
+IncludeBlocks: Preserve
+AlignTrailingComments: true
+AlignConsecutiveDeclarations: true
+AlignConsecutiveAssignments: true
+AlignConsecutiveMacros: true
+
+# ---- 参数/函数换行控制 ----
+BinPackArguments: false
+BinPackParameters: false
+AllowAllParametersOfDeclarationOnNextLine: false
+
+PointerAlignment: Right
+IndentPPDirectives: None
